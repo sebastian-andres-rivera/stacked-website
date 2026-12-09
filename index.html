@@ -2,7 +2,10 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./style.css"> 
+    <link rel="icon" href="./favicon-32x32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="./favicon-16x16.png" sizes="16x16" type="image/png">
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home Page | Stacked - Bar &amp; Grill</title>
   </head>
@@ -12,14 +15,14 @@
     <header>
       <nav class="sub-header">
         <ul>
-          <li><a aria-label href="#">Language</a></li>
-          <li><a aria-label href="#">Accessibility</a></li>
-          <li><a aria-label href="#">Help</a></li>
+          <li><a aria-label="Language" href="#">Language</a></li>
+          <li><a aria-label="Accessibility" href="#">Accessibility</a></li>
+          <li><a aria-label="Help" href="#">Help</a></li>
         </ul>
       </nav>
       <nav class="main-header">
         <ul class="logo">
-          <li><a aria-label href="index.html" id="home-button"><img src="./new-logo.png" alt="Restaurant name home"></a></li>
+          <li><a aria-label="Home" href="index.html" id="home-button"><img src="./new-logo.png" alt="Restaurant name home"></a></li>
         </ul>
         <script src="script.js" defer>
       const hamburger = document.querySelector('.hamburger');
@@ -37,9 +40,9 @@
           <span></span>
         </button>
         <ul class="nav-menu">
-          <li><a href="about.html">About Us</a></li>
-          <li><a href="menu.html">Our Menu</a></li>
-          <li><a href="contact.html">Contact Us</a></li>
+          <li><a aria-label="About Us" href="about.html">About Us</a></li>
+          <li><a aria-label="Our Menu" href="menu.html">Our Menu</a></li>
+          <li><a aria-label="Contact Us" href="contact.html">Contact Us</a></li>
         </ul>
       </nav>
     </header>
@@ -56,7 +59,7 @@
         <div class="hero-content">
           <h1>Let loose at the bar &amp; grill</h1>
           <nav>
-            <a aria-label href="menu.html">Order Now</a>
+            <a aria-label="Order Now" href="menu.html">Order Now</a>
           </nav>
         </div>
       </section>
@@ -64,38 +67,62 @@
       <br>
       
       <h2>Our Most Popular Items &amp; Beverages</h2>
-      <section class="hero-section" id="section-2">
-        <div class="hero-slides">
-          <img src="./1.jpg" alt="Popular menu items and drinks" loading="lazy"> 
+      <section class="popular-items" id="section-2">
+        <div class="item-tiles">
+          <img src="./1.jpg" alt="Popular menu items and drinks" loading="lazy">
+          <div class="item-details">
+            <h3>Avacado Burger</h3>
+            <p>Enjoy some fresh avacado on top some chicken breast with freshly cut sprouts and mushrooms</p>
+          </div>
+        </div>
+        <div class="item-tiles">  
           <img src="./2.jpg" alt="Popular menu items and drinks" loading="lazy">
+          <div class="item-details">
+            <h3>Stack your burger, the way you like it!</h3>
+            <p>Customize your burger, with a side you like to have with the Stack-Your-Burger Combo</p>
+          </div>
+        </div>
+        <div class="item-tiles">
           <img src="./3.jpg" alt="Popular menu items and drinks" loading="lazy">
+          <div class="item-details">
+            <h3>Stacked BBQ Burger Meal</h3>
+            <p>Have a side of onion rings, with the famous Stacked BBQ Burger with some BBQ sauce</p>
+          </div>
+        </div>
+        <div class="item-tiles">
           <img src="./4.jpg" alt="Popular menu items and drinks" loading="lazy">
-          <div class="hero-overlay"></div>
-            <div class="hero-content">
-            </div>
+          <div class="item-details">
+            <h3>Sunrise - Mixed Drink</h3>
+            <p>A mix of orange juice and grenadine syrup with some smooth tequila. Poured over some ice, with a garish orange slice</p>
+          </div>
+        </div>
+        <a aria-label="Our Menu" href="menu.html">See Our Menu</a>
       </section>
     </main>
     
     <footer>
       <nav class="footer">
         <ul>
-          <li><a aria-label href="#">Language</a></li>
-          <li><a aria-label href="#">Accessibility</a></li>
+          <li><a aria-label="Language" href="#">Language</a></li>
+          <li><a aria-label="Accessibility" href="#">Accessibility</a></li>
           <li><a aria-label href="#">Help</a></li>
-          <li><a aria-label href="index.html">Home</a></li>
-          <li><a aria-label href="about.html">About</a></li>
-          <li><a aria-label href="menu.html">Our Menu</a></li>
-          <li><a aria-label href="contact.html">Contact Us</a></li>
+          <li><a aria-label="Home" href="index.html">Home</a></li>
+          <li><a aria-label="About Us" href="about.html">About</a></li>
+          <li><a aria-label="Our Menu" href="menu.html">Our Menu</a></li>
+          <li><a aria-label="Contact Us" href="contact.html">Contact Us</a></li>
         </ul>
       </nav>
       <nav class="social-media"> 
         <ul>          
           <li><p>Our Social Media:</p></li>
-          <li><a aria-label href="https://www.instagram.com/stackedvisalia/" target="_blank" rel="noopener">Instagram</a></li>
-          <li><a aria-label href="https://www.facebook.com/stackedvisalia/" target="_blank" rel="noopener">Facebook</a></li>
-          <li><a aria-label href="https://www.yelp.com/biz/stacked-bar-and-grill-visalia" target="_blank" rel="noopener">Yelp</a></li>
+          <li><a aria-label="Our Instagram" href="https://www.instagram.com/stackedvisalia/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a aria-label="Our Facebook" href="https://www.facebook.com/stackedvisalia/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+          <li><a aria-label="Our Yelp Page" href="https://www.yelp.com/biz/stacked-bar-and-grill-visalia" target="_blank" rel="noopener noreferrer">Yelp</a></li>
         </ul>
       </nav>
     </footer>
+    <div class="bottom-bar">
+         <p>This is a part of a portfolio, not the real Stacked website - 2026</p>
+    </div>
   </body>
 </html>

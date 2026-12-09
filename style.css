@@ -16,7 +16,7 @@
 }
 html {
   background-color: #E6E6E6;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: sans-serif;
 }
 body {
   font-family: Arial, Helvetica, sans-serif;
@@ -368,7 +368,7 @@ footer li {
 .social-media li {
   float: none; 
 }
-.section-background img {
+.article-background img {
   border-radius: 1rem;
 }
 .article-hero {
@@ -389,10 +389,11 @@ footer li {
 .article-background {
   grid-area: 1 / 1 / -1 / -1;
   display: block;
-  position: relative; 
+  position: absolute; 
+  inset: 0;
   width: 100%; 
-  height: auto; 
-  object-fit: contain; 
+  height: 100%; 
+  object-fit: cover; 
   z-index: 0;
 }
 .article-hero::after {
@@ -445,18 +446,21 @@ footer li {
   justify-content: center; 
   gap: 1rem;
 } 
-.article-hero .grid-items button {
+.article-hero .grid-items a {
   font-family: Helvetica;
   background-color: white;
   color: black; 
   padding: 6px; 
   border-radius: 5px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  text-shadow: none;
   transition: background-color 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
 } 
-.article-hero .grid-items button:hover, 
-.article-hero .grid-items button:focus-visible {
+.article-hero .grid-items a:hover, 
+.article-hero .grid-items a:focus-visible {
   background-color: #77F628; 
   border-color: #52B909;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
 }
 .article-hero .grid-items .card {
   display: flex; 
@@ -531,11 +535,17 @@ footer li {
   border-radius: 0.5rem; 
 }
 .hero-menu .card h4 {
-  flex: 1; 
+  flex: 1 1 auto;
+  min-width: 0; 
   margin: 0; 
   font-size: 1.1rem; 
   font-weight: 600; 
   line-height: 1.3;
+}
+.hero-menu .price {
+  flex: 0 0 auto; 
+  font-weight: 700; 
+  white-space: nowrap;
 }
 .hero-menu .card a {
   font-size: 1.05rem; 
@@ -549,6 +559,7 @@ footer li {
     grid-template-columns: 1fr; 
   } 
   .hero-menu .dish-thumbnail {
+    flex: 0 0 72px; 
     width: 72px; 
     height: 72px; 
   } 
@@ -587,4 +598,24 @@ footer li {
   background-color: black;
   color: white; 
   border: 2px solid #77F628; 
+}
+
+@media (max-width: 600px) {
+  footer {
+    display: block; 
+    text-align: center; 
+    gap: 0; 
+    padding-left: 1rem; 
+    padding-right: 1rem; 
+    overflow: visible;
+  } 
+  footer nav {
+    margin-bottom: 1.5rem; 
+  }
+  .footer ul, 
+  .social-media ul {
+    flex-direction: row; 
+    flex-wrap: wrap; 
+    justify-content: center; 
+  }
 }

@@ -1,7 +1,25 @@
 # stacked-website
-This is a Finals college project from Web Design, a concept of Stacked's own website. This is not an official repo from Stacked, and it's not the official Stacked website. 
+Sebastian Andres Rivera 
+12/9/2026
 
-FINAL UPDATE: COMPATIBLE WITH MOST SMARTPHONE DEVICES, COMFORTABLE CSS CHANGES BEEN MADE FOR PRESENTATION
+Project name: Stacked Website Design Revision
+
+This is suppose to be Stacked's website, Stacked is a local bar in California and there's a location in my area. They have a website already I've found down the line while creating this. So I have this as a way of how I would've made their website for the world to see and advertise their establishment. This is only a Finals college project from Web Design, a concept of Stacked's own website. This is not an official repo from Stacked, and it's not the official Stacked website. 
+
+Features: 
+- Hamburger menu for mobile devices (script.js)
+- Image Hero-section on home page for mobile devices
+- Compatible menu for desktop and mobile
+- ARIA navigation for users who have access to keyboard 
+- Instagram, Facebook and Yelp links lead to the official profiles of Stacked Bar & Grill, in about.html and footer
+- Comfortable interface to use on Desktop and mobile devices
+- Stacked Logo can be used as the home button
+- Inserted favicon in 32x, 16x and on Apple devices
+- Smooth performance, and good image loading 
+
+Created with Sublime Text and CodePen.io. 
+
+Tools used: Microsoft Edge & MS Edge's Developer Tools, WAVE Extension, Lighthouse Extension, Accessibility Insights for Web. 
 
 ![Display of index.html](screenshots/desktop-home.png)
 ![Display of about.html](screenshots/desktop-about.png)

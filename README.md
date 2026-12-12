@@ -4,6 +4,8 @@ Sebastian Andres Rivera
 
 Project name: Stacked Website Design Revision
 
+Link to live site: https://sebastian-andres-rivera.github.io/stacked-website/index.html
+
 This is suppose to be Stacked's website, Stacked is a local bar in California and there's a location in my area. They have a website already I've found down the line while creating this. So I have this as a way of how I would've made their website for the world to see and advertise their establishment. This is only a Finals college project from Web Design, a concept of Stacked's own website. This is not an official repo from Stacked, and it's not the official Stacked website. 
 
 Features: 

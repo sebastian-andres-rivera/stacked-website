@@ -25,15 +25,15 @@
           <li><a aria-label="Home" href="index.html" id="home-button"><img src="./new-logo.png" alt="Restaurant name home"></a></li>
         </ul>
         <script src="script.js" defer>
-      const hamburger = document.querySelector('.hamburger');
-      const navMenu = document.querySelector('.nav-menu');
-      console.log('button:', hamburger, 'menu:', navMenu);
+          const hamburger = document.querySelector('.hamburger');
+          const navMenu = document.querySelector('.nav-menu');
+          console.log('button:', hamburger, 'menu:', navMenu);
 
-      hamburger.addEventListener('click', () => {
-        const isOpen = navMenu.classList.toggle('open'); 
-        hamburger.setAttribute('aria-expanded', isOpen);
-      }); 
-    </script>
+          hamburger.addEventListener('click', () => {
+          const isOpen = navMenu.classList.toggle('open'); 
+          hamburger.setAttribute('aria-expanded', isOpen);
+          }); 
+        </script> 
         <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
           <span></span>
           <span></span>
@@ -47,8 +47,6 @@
       </nav>
     </header>
 
-    
-    
     <main>
       <section class="hero-section" id="section-1">
         <div class="hero-slides">
@@ -98,7 +96,7 @@
         </div>
         <div class="button">
           <a aria-label="Our Menu" href="menu.html">See Our Menu</a>
-        <div> 
+        </div> 
       </section>
     </main>
     

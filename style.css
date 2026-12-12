@@ -24,19 +24,15 @@ body {
 }
 h1 {
   font-family: Helvetica;
-  font-style: ;
 }
 h2 {
   font-family: Helvetica;
-  font-style: ;
 }
 h3 {
   font-family: Helvetica;
-  font-style: ;
 }
 h4 {
   font-family: Helvetica;
-  font-style: ;
 }
 p {
   font-family: Arial;
@@ -151,7 +147,7 @@ main {
     display: flex;
   }
   .hero-section img {
-    width: 100%;
+    width: 100%; 
     height: 0 auto;
   }
 }
@@ -308,7 +304,8 @@ main {
 }
 .popular-items a:hover, 
 .popular-items a:focus-visible {
-  background-color: white; 
+  background-color: black; 
+  color: white;
   border: 2px solid #77F628;
 }
 .popular-items .button {
@@ -331,8 +328,7 @@ img {
   display: block;
 }
 footer {
-  background-color: darkgrey; 
-  color: black;
+  background-color: #D3D3D3; 
   overflow: hidden;
   display: flex; 
   justify-content: center; 
@@ -485,6 +481,14 @@ footer li {
   float: none;
   margin: 0; 
   padding: 0;  
+  color: white; 
+  text-align: center;
+  font-family: Helvetica; 
+  font-size: 1rem; 
+  line-height: 1.6; 
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.8);
+}
+.article-hero article p {
   color: white; 
   text-align: center;
   font-family: Helvetica; 

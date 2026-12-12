@@ -18,8 +18,15 @@ Features:
 - Smooth performance, and good image loading 
 
 Created with Sublime Text and CodePen.io. 
+Debugging Tools: W3C Markup Validation, W3C CSS Validator. 
 
 Tools used: Microsoft Edge & MS Edge's Developer Tools, WAVE Extension, Lighthouse Extension, Accessibility Insights for Web. 
+
+-----
+
+# Update - 12/11/2026
+
+- Changed Footer background color to a lighter shade of gray, for better contrast for readability. 
 
 ![Display of index.html](screenshots/desktop-home.png)
 ![Display of about.html](screenshots/desktop-about.png)
@@ -28,3 +35,4 @@ Tools used: Microsoft Edge & MS Edge's Developer Tools, WAVE Extension, Lighthou
 ![Display of index.html's hero-section for mobile phones](screenshots/mobile-home-hero.jpg)
 ![Display of about.html in mobile view](screenshots/mobile-about.jpg) 
 ![Display of menu.html in mobile view](screenshots/mobile-menu.jpg)
+

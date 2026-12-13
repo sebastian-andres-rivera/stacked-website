@@ -2,13 +2,13 @@
   width: 100%;
   padding: 10%; 
 }
-@media (mid-width: 786px){
+@media (min-width: 786px){
   .container {
     width: 90%;
     margin: 0 auto;
   }
 }
-@media (mid-width: 1025px){
+@media (min-width: 1025px){
   .container {
     width: 80%; 
     max-width: 1200px; 
@@ -22,7 +22,7 @@ body {
   font-family: Arial, Helvetica, sans-serif;
   margin: 0px; 
 }
-h1 {
+h1, {
   font-family: Helvetica;
 }
 h2 {
@@ -43,23 +43,22 @@ main {
   padding-left: 20px;
   padding-right: 20px;
   padding-bottom: 40px;
-  padding-top: 10px;
+  padding-top: 20px;
   border-radius: 1rem; 
   border: 1px; 
   outline-color: darkgrey;
   box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.4);
-
 }
 .sub-header ul {
   background-color: black;
   list-style-type: none;
-  padding: 0.5px; 
-  margin: 0px; 
+  padding: 1px; 
+  margin: 0; 
   overflow: hidden;
 }
 .sub-header a {
   color: white;
-  padding-left: 15px;
+  margin-left: 15px;
   text-decoration: none; 
   display: block; 
   text-align: center;
@@ -172,8 +171,8 @@ main {
   .footer ul, 
   .social-media ul {
     align-items: center; 
-    padding-left: 5rem; 
-    padding-right: 5rem;
+    margin-left: 5rem; 
+    margin-right: 5rem;
   }
 }
 .hero-section {
@@ -258,6 +257,11 @@ main {
   flex-direction: column; 
   gap: 1.25rem; 
   padding: 1rem;
+  outline-color: #E6E6E6;
+  border: 1px solid #E6E6E6;
+  border-radius: 1rem;
+  background-color: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
 }
 .popular-items .item-tiles {
   display: flex; 
@@ -297,6 +301,7 @@ main {
   color: black; 
   border: 2px solid #52B909; 
   border-radius: 5px;
+  outline-color: darkgrey;
   padding: 1rem;
   pointer-events: auto;
   text-decoration: none; 
@@ -352,21 +357,22 @@ footer li {
   color: #36454F;
   text-decoration: none;
   display: block;
-  padding: 6px 12px;
+  margin: 6px 12px;
   overflow: hidden;
 }
 .social-media a {
   color: #36454F;
   text-decoration: none;
   display: block;
-  padding: 6px 12px;
+  margin: 6px 12px;
   overflow: hidden; 
 }
 .social-media p {
   color: #36454F;
   text-decoration: none;
   display: block;
-  padding: 6px 12px;
+  margin: 6px 12px;
+  margin-bottom: 1rem;
   overflow: hidden;
 }
 .footer a:hover {
@@ -703,8 +709,17 @@ footer li {
 }
 @media (min-width: 1024px) {
   main .popular-items-heading {
+    margin-top: 4rem;
     margin-left: 14.25rem;
     font-size: 2rem;
+  }
+  .hero-content .home-heading {
+    font-size: 4rem;
+  }
+}
+@media (max-width: 600px) {
+  main .popular-items-heading {
+    margin-top: 4rem;
   }
 }
 @media (min-width: 1024px) {
@@ -746,5 +761,87 @@ footer li {
     max-width: 75ch; 
     color: white; 
     text-shadow: 0 2px 6px rgba(0, 0, 0, 1.0);
+  }
+}
+.contact-article {
+  text-align: left; 
+  margin-top: 2rem;
+  margin-left: 2rem;
+  margin-right: 2rem;
+  margin-bottom: 4rem; 
+  object-fit: contain;
+}
+.contact-article h1 {
+  margin-bottom: 1rem;
+  margin-left: 1rem;
+}
+.contact-article h2 {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  margin-left: 1rem;
+}
+.contact-article p {
+  margin-top: 12px;
+  margin-left: 2rem;
+  margin-bottom: 1rem;
+  margin-right: 0;
+  line-height: 1.5rem;
+}
+@media (max-width: 600px) {
+  .contact-article {
+    text-align: center; 
+    margin-top: 2rem;
+    margin-left: 2rem;
+    margin-right: 2rem;
+    margin-bottom: 4rem; 
+    object-fit: contain;
+  }
+  .contact-article h1 {
+    text-align: center;
+    margin-bottom: 2rem;
+    margin-top: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+  }
+  .contact-article h2 {
+    text-align: center;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    margin-left: 0px; 
+    margin-right: 0px;
+  }
+  .contact-article p {
+    text-align: center;
+    margin-top: 12px;
+    margin-bottom: 1rem;
+    margin-right: 0px; 
+    margin-left: 0px;
+    line-height: 1.5rem;
+  }
+}
+@media (min-width: 1024px) {
+  .contact-article {
+    text-align: left; 
+    margin-top: 2rem;
+    margin-left: 2rem;
+    margin-right: 2rem;
+    margin-bottom: 4rem; 
+    object-fit: contain;
+  }
+  .contact-article h1 {
+    margin-bottom: 1rem;
+    margin-left: 1rem;
+  }
+  .contact-article h2 {
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    margin-left: 1rem;
+  }
+  .contact-article p {
+    margin-top: 12px;
+    margin-left: 2rem;
+    margin-bottom: 1rem;
+    margin-right: 0;
+    line-height: 1.5rem;
   }
 }

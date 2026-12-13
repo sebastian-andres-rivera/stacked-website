@@ -26,6 +26,12 @@ Tools used: Microsoft Edge & MS Edge's Developer Tools, WAVE Extension, Lighthou
 
 -----
 
+![Display of index.html](screenshots/desktop-home.png)
+![Display of about.html](screenshots/desktop-about.png)
+![Display of menu.html](screenshots/desktop-menu.png) 
+
+-----
+
 # Update - 12/11/2026
 
 - Changed Footer background color to a lighter shade of gray, for better contrast for readability.
@@ -42,7 +48,10 @@ Tools used: Microsoft Edge & MS Edge's Developer Tools, WAVE Extension, Lighthou
 - Renamed some files and class tags (class="example name here") in index.html, and source paths. 
 - Pending final testing on live site for desktop & mobile phone. 
 
-![Display of index.html](screenshots/desktop-home.png)
-![Display of about.html](screenshots/desktop-about.png)
-![Display of menu.html](screenshots/desktop-menu.png) 
+----- 
+
+# Update - 12/13/2026, 1:38 AM 
+
+- Finalized CSS, and finalized project. No further bugs remaining in the footer. 
+
 

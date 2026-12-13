@@ -20,19 +20,9 @@
       </nav>
       <nav class="main-header">
         <ul class="logo">
-          <li><a aria-label="Home" href="index.html" id="home-button"><img src="./new-logo.png" alt="Restaurant name home" type="image/png"></a></li>
-        </ul>
-        <script src="script.js" defer>
-          const hamburger = document.querySelector('.hamburger');
-          const navMenu = document.querySelector('.nav-menu');
-          console.log('button:', hamburger, 'menu:', navMenu);
-
-          hamburger.addEventListener('click', () => {
-          const isOpen = navMenu.classList.toggle('open'); 
-          hamburger.setAttribute('aria-expanded', isOpen);
-          }); 
-        </script> 
-        <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <li><a aria-label="Home" href="index.html" id="home-button"><img src="./new-logo.png" alt="Restaurant name home"></a></li>
+        </ul> 
+        <button class="hamburger" aria-label="Toggle menu" aria-expanded="false" tabindex="0">
           <span></span>
           <span></span>
           <span></span>
@@ -47,9 +37,9 @@
     <main>
       <section class="hero-section" id="section-1">
         <div class="hero-slides">
-          <img src="./hero-image-1.jpg" alt="stacked-dining-table" type="image/jpeg">
-          <img src="./hero-image-2.jpg" alt="sitting at the table" type="image/jpeg">
-          <img src="./hero-image-3.jpg" alt="buying a drink" type="image/jpeg"></div>
+          <img src="./hero-image-1.jpg" alt="Stacked dining table">
+          <img src="./hero-image-2.jpg" alt="Guest having a good time inside the restaurant">
+          <img src="./hero-image-3.jpg" alt="Bartender serving drinks"></div>
         <div class="hero-overlay"></div>
         <div class="hero-content">
           <h1 class="home-heading">Let loose at the bar &amp; grill</h1>
@@ -61,30 +51,30 @@
       <h2 class="popular-items-heading">Our Most Popular Items &amp; Beverages</h2>
       <section class="popular-items" id="section-2">
         <div class="item-tiles">
-          <img src="./menu-tile-1.jpg" alt="Popular menu items and drinks" type="image/jpeg" loading="lazy">
+          <img src="./menu-tile-1.jpg" alt="Popular menu items and drinks" loading="lazy">
           <div class="item-details">
-            <h3>Avacado Burger</h3>
-            <p>Enjoy some fresh avacado on top some chicken breast with freshly cut sprouts and mushrooms</p>
+            <h3>Avocado Burger</h3>
+            <p>Enjoy some fresh avocado on top some chicken breast with freshly cut sprouts and mushrooms</p>
           </div>
         </div>
         <div class="item-tiles">  
-          <img src="./menu-tile-2.jpg" alt="Popular menu items and drinks" type="image/jpeg" loading="lazy">
+          <img src="./menu-tile-2.jpg" alt="Popular menu items and drinks" loading="lazy">
           <div class="item-details">
             <h3>Stack your burger, the way you like it!</h3>
             <p>Customize your burger, with a side you like to have with the Stack-Your-Burger Combo</p>
           </div>
         </div>
         <div class="item-tiles">
-          <img src="./menu-tile-3.jpg" alt="Popular menu items and drinks" type="image/jpeg" loading="lazy">
+          <img src="./menu-tile-3.jpg" alt="Popular menu items and drinks" loading="lazy">
           <div class="item-details">
             <h3>Stacked BBQ Burger Meal</h3>
             <p>Have a side of onion rings, with the famous Stacked BBQ Burger with some BBQ sauce</p>
           </div>
         </div>
         <div class="item-tiles">
-          <img src="./menu-tile-4.jpg" alt="Popular menu items and drinks" type="image/jpeg" loading="lazy">
+          <img src="./menu-tile-4.jpg" alt="Popular menu items and drinks" loading="lazy">
           <div class="item-details">
-            <h3>Sunrise - Mixed Drink</h3>
+            <h3>California Sunrise - Mixed Drink</h3>
             <p>A mix of orange juice and grenadine syrup with some smooth tequila. Poured over some ice, with a garish orange slice</p>
           </div>
         </div>
@@ -117,5 +107,16 @@
     <div class="bottom-bar">
       <p>This is a part of a portfolio, not the real Stacked website - 2026</p>
     </div>
+    <script src="script.js" defer></script>
+    <script>
+      const hamburger = document.querySelector('.hamburger');
+      const navMenu = document.querySelector('.nav-menu');
+      console.log('button:', hamburger, 'menu:', navMenu);
+
+      hamburger.addEventListener('click', () => {
+        const isOpen = navMenu.classList.toggle('open'); 
+        hamburger.setAttribute('aria-expanded', isOpen);
+      }); 
+    </script>
   </body>
 </html>

@@ -20,6 +20,7 @@ Features:
 - Smooth performance, and good image loading 
 
 Created with Sublime Text and CodePen.io. 
+
 Debugging Tools: W3C Markup Validation, W3C CSS Validator, zzzcode.ai (AI Bug Detector). 
 
 Tools used: Microsoft Edge & MS Edge's Developer Tools, WAVE Extension, Lighthouse Extension, Accessibility Insights for Web. 
@@ -28,7 +29,7 @@ Tools used: Microsoft Edge & MS Edge's Developer Tools, WAVE Extension, Lighthou
 
 ![Display of index.html](screenshots/desktop-home.png)
 ![Display of about.html](screenshots/desktop-about.png)
-![Display of menu.html](screenshots/mobile-menu.png) 
+![Display of menu.html](screenshots/mobile-menu.jpg) 
 
 -----
 

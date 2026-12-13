@@ -28,13 +28,21 @@ Tools used: Microsoft Edge & MS Edge's Developer Tools, WAVE Extension, Lighthou
 
 # Update - 12/11/2026
 
-- Changed Footer background color to a lighter shade of gray, for better contrast for readability. 
+- Changed Footer background color to a lighter shade of gray, for better contrast for readability.
+
+-----
+
+# Update - 12/13/2026, 12:17 AM 
+
+- Updated HTML & CSS for the 'contact.html' 
+- Polished more HTML elements and tags, scanned for typos or invalid coding. 
+- New additional CSS decoration for the 'Most Popular Items & Beverages' section in the 'index.html'. 
+- New <article> HTML tags have been added to the 'contact.html'. 
+- Pending final testing on live site for desktop & mobile phone. 
+- Renamed some files and class tags (class="example name here") in index.html, and source paths. 
+- Pending final testing on live site for desktop & mobile phone. 
 
 ![Display of index.html](screenshots/desktop-home.png)
 ![Display of about.html](screenshots/desktop-about.png)
-![Display of the home page's item tiles](screenshots/desktop-home-tiles.png)
 ![Display of menu.html](screenshots/desktop-menu.png) 
-![Display of index.html's hero-section for mobile phones](screenshots/mobile-home-hero.jpg)
-![Display of about.html in mobile view](screenshots/mobile-about.jpg) 
-![Display of menu.html in mobile view](screenshots/mobile-menu.jpg)
 

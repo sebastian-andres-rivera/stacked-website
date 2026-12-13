@@ -61,3 +61,7 @@ Tools used: Microsoft Edge & MS Edge's Developer Tools, WAVE Extension, Lighthou
 
 - Scanned for some final bugs in the HTML files and CSS, then did some finalized polishing. 
 - This is the final update for this final project.
+- Removed some unnecessary attributes. 
+- Renamed images for the "alt" attributes. 
+- Rearranged CSS attributes, elements and psuedes for better organization. For both mobile & desktop view. 
+- Scanned for final bugs before finalizing project.

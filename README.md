@@ -29,7 +29,7 @@ Tools used: Microsoft Edge & MS Edge's Developer Tools, WAVE Extension, Lighthou
 
 ![Display of index.html](screenshots/desktop-home.png)
 ![Display of about.html](screenshots/desktop-about.png)
-![Display of menu.html](screenshots/mobile-menu.jpg) 
+![Display of menu.html](screenshots/mobile-menu.png) 
 
 -----
 
